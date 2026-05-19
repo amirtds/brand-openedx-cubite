@@ -1,0 +1,16 @@
+// =============================================================================
+// Cubite brand — Font stack
+// -----------------------------------------------------------------------------
+// Inter is loaded from Google Fonts at runtime. For air-gapped deployments,
+// self-host by copying the woff2 files into paragon/fonts/ and switching the
+// src URLs below.
+// =============================================================================
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap');
+
+:root {
+  --pgn-typography-font-family-base: 'Inter', -apple-system, BlinkMacSystemFont,
+    'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  --pgn-typography-font-family-monospace: 'JetBrains Mono', SFMono-Regular,
+    Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace;
+}

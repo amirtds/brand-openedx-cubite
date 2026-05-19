@@ -1,0 +1,25 @@
+{
+  "name": "@cubite/brand-openedx",
+  "version": "1.0.0",
+  "description": "Cubite brand package for Open edX micro-frontends. Drop-in replacement for @openedx/brand-openedx.",
+  "main": "paragon/index.scss",
+  "files": [
+    "paragon",
+    "logo.svg",
+    "logo-trademark.svg",
+    "logo-white.svg",
+    "favicon.ico",
+    "apple-touch-icon.png"
+  ],
+  "scripts": {
+    "test": "echo \"No tests for brand package\" && exit 0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/cubite/brand-openedx-cubite.git"
+  },
+  "keywords": ["openedx", "brand", "cubite", "theme", "paragon"],
+  "author": "Cubite <hello@cubite.io>",
+  "license": "Apache-2.0",
+  "homepage": "https://cubite.io"
+}

@@ -1,0 +1,6 @@
+// Entry point consumed by Open edX MFEs via `@openedx/brand` alias.
+// MFE webpack configs import this file, then apply Paragon defaults on top.
+
+@import './fonts';
+@import './variables';
+@import './overrides';
